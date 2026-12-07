@@ -96,6 +96,6 @@
   </a>
 </p>
 
-<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=rishikeshvedpathak&show_icons=true&locale=en&layout=compact&theme=algolia" alt="rishikeshvedpathak" /></p>
+<p><img align="left" src="https://github-stats-extended.vercel.app/api/top-langs?username=rishikeshvedpathak&show_icons=true&locale=en&layout=compact&theme=algolia" alt="rishikeshvedpathak" /></p>
 
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=rishikeshvedpathak&show_icons=true&locale=en&theme=algolia" alt="rishikeshvedpathak" /></p>
+<p>&nbsp;<img align="center" src="https://github-stats-extended.vercel.app/api?username=rishikeshvedpathak&show_icons=true&locale=en&theme=algolia" alt="rishikeshvedpathak" /></p>
