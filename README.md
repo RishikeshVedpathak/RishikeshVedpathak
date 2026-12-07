@@ -1,6 +1,8 @@
 <h1 align="center">Hi 👋, I'm Rishikesh Vedpathak</h1>
 <h3 align="center">A passionate frontend developer. I focus my attention and efforts on front-end development and to give people a great browsing experience. I enjoy facing new challenges and learning new things to expand and develop my skill set.</h3>
 
+![Typing SVG](https://readme-stats-github.pages.dev/api/typing?lines=A%20passionate%20senior%20developer.&theme=shadow&color=%23b13939&particleColor=%230f1115&background=%23ff7857)
+
 :earth_asia: Know about my experiences [https://rishi-vedpathak.netlify.app/](https://rishi-vedpathak.netlify.app/)
 
 📝 I regularly write articles on [https://dev.to/rishikeshvedpathak](https://dev.to/rishikeshvedpathak)
@@ -8,6 +10,10 @@
 💬 Ask me about **JavaScript, React, CSS, Web development**
 
 📫 How to reach me **rsvedpathak@gmail.com**
+
+![RishikeshVedpathak's GitHub Stats](https://readme-stats-github.pages.dev/api?username=RishikeshVedpathak&theme=shadow)
+
+![Top Languages](https://readme-stats-github.pages.dev/api/top-langs?username=RishikeshVedpathak&theme=shadow)
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
@@ -96,6 +102,5 @@
   </a>
 </p>
 
-<p><img align="left" src="https://github-stats-extended.vercel.app/api/top-langs?username=rishikeshvedpathak&show_icons=true&locale=en&layout=compact&theme=algolia" alt="rishikeshvedpathak" /></p>
-
-<p>&nbsp;<img align="center" src="https://github-stats-extended.vercel.app/api?username=rishikeshvedpathak&show_icons=true&locale=en&theme=algolia" alt="rishikeshvedpathak" /></p>
+![languages-default](https://stats.pphat.top/languages?username=pphatdev)
+![stats-combined](https://stats.pphat.top/stats?username=rishikeshvedpathak&theme=dracula&custom_title=My%20GitHub%20Stats&data_border_style=frame&data_border_frame=out&show_icons=true)
